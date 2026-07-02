@@ -1,9 +1,9 @@
 # Local .terraform directories
-**/.terraform/*
+.terraform/
 
 # .tfstate files (Contains sensitive data, use remote backends instead)
-*.tfstate
-*.tfstate.*
+.tfstate
+.tfstate.*
 
 # Crash logs
 crash.log
